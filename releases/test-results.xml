@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jchua.thornveil.SimulationTest" tests="23" skipped="0" failures="0" errors="0" timestamp="2026-12-25T04:39:54" hostname="redacted" time="5.442">
+  <properties/>
+  <testcase name="contactDamageHasInvulnerability" classname="com.jchua.thornveil.SimulationTest" time="0.048"/>
+  <testcase name="settlementIsIdempotentForWinAndLoss" classname="com.jchua.thornveil.SimulationTest" time="0.001"/>
+  <testcase name="startsWithWitchBoltAndFullHealth" classname="com.jchua.thornveil.SimulationTest" time="0.0"/>
+  <testcase name="weaponsScaleWithLevel" classname="com.jchua.thornveil.SimulationTest" time="0.001"/>
+  <testcase name="crowdedDropsPreserveOriginalNegativeSliceAndTotalExperience" classname="com.jchua.thornveil.SimulationTest" time="0.004"/>
+  <testcase name="failedWriteCanBeRetried" classname="com.jchua.thornveil.SimulationTest" time="0.019"/>
+  <testcase name="levelPausesAndChoiceResumes" classname="com.jchua.thornveil.SimulationTest" time="0.003"/>
+  <testcase name="fullBattleSnapshotRetainsBossAndContinuesIdentically" classname="com.jchua.thornveil.SimulationTest" time="0.053"/>
+  <testcase name="pendingChoicesAreNotLostOnRestore" classname="com.jchua.thornveil.SimulationTest" time="0.003"/>
+  <testcase name="kotlinMatchesOriginalTypeScriptReferenceTrajectories" classname="com.jchua.thornveil.SimulationTest" time="5.133"/>
+  <testcase name="movesAtOriginalSpeedAndNormalizesDiagonal" classname="com.jchua.thornveil.SimulationTest" time="0.0"/>
+  <testcase name="thirtyFpsRenderingDoesNotChangeSixtyHzSimulation" classname="com.jchua.thornveil.SimulationTest" time="0.019"/>
+  <testcase name="orderedWriterNeverOverwritesSettlementWithOldSnapshot" classname="com.jchua.thornveil.SimulationTest" time="0.016"/>
+  <testcase name="elitesDropChests" classname="com.jchua.thornveil.SimulationTest" time="0.001"/>
+  <testcase name="tenMinutesSpawnsBossButDoesNotWin" classname="com.jchua.thornveil.SimulationTest" time="0.002"/>
+  <testcase name="corruptPrimaryFallsBackWithoutSilentReset" classname="com.jchua.thornveil.SimulationTest" time="0.015"/>
+  <testcase name="fullBuildOffersOnlyTwoSupplyCards" classname="com.jchua.thornveil.SimulationTest" time="0.001"/>
+  <testcase name="spawnRateIncreasesOverTime" classname="com.jchua.thornveil.SimulationTest" time="0.12"/>
+  <testcase name="slotsAndMaxLevelsAreRespected" classname="com.jchua.thornveil.SimulationTest" time="0.001"/>
+  <testcase name="boltKillsAndDropsExperience" classname="com.jchua.thornveil.SimulationTest" time="0.0"/>
+  <testcase name="upgradesHaveOriginalCostsAndApplyOnlyToNewRuns" classname="com.jchua.thornveil.SimulationTest" time="0.0"/>
+  <testcase name="harderSettingsAndLaterMapsAreTougher" classname="com.jchua.thornveil.SimulationTest" time="0.0"/>
+  <testcase name="deathAndReviveMatchOriginal" classname="com.jchua.thornveil.SimulationTest" time="0.002"/>
+  <system-out><![CDATA[LONG_REFERENCE easy.0.10800 expectedKills=439 actualKills=439 expectedDamage=13398 actualDamage=13398.0 level=14 expectedLevel=14
+LONG_REFERENCE easy.0.36001 expectedKills=3997 actualKills=3997 expectedDamage=322042 actualDamage=322042.0 level=35 expectedLevel=35
+LONG_REFERENCE normal.1.10800 expectedKills=520 actualKills=520 expectedDamage=26629.366666673515 actualDamage=26629.366666673515 level=14 expectedLevel=14
+LONG_REFERENCE normal.1.36001 expectedKills=4894 actualKills=4900 expectedDamage=747499.4666651725 actualDamage=748713.166664857 level=38 expectedLevel=38
+LONG_REFERENCE hard.2.10800 expectedKills=571 actualKills=569 expectedDamage=52045 actualDamage=51986.0 level=15 expectedLevel=15
+LONG_REFERENCE hard.2.36001 expectedKills=5398 actualKills=5398 expectedDamage=1417169 actualDamage=1429416.0 level=39 expectedLevel=39
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
